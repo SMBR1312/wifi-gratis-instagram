@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Instagram</title>
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2016%2016'%3E%3Ctext%20x='0'%20y='14'%3E%F0%9F%93%B7%3C/text%3E%3C/svg%3E"
+        type="image/svg+xml" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0px;
+            padding: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #fafafa;
+        }
+        .login-container {
+            width: 90%;
+            max-width: 350px;
+            margin: auto;
+            padding: 30px 40px;
+            border: 1px solid #dbdbdb;
+            border-radius: 1px;
+            margin-top: 20px;
+            background-color: #fff;
+        }
+        #logo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .g-input {
+            width: calc(100% - 16px);
+            margin-top: 6px;
+            height: 36px;
+            padding: 9px 8px;
+            font-size: 12px;
+            color: #262626;
+            border: 1px solid #dbdbdb;
+            border-radius: 3px;
+            background-color: #fafafa;
+        }
+        .gbtn-primary {
+            margin-top: 12px;
+            width: 95%;
+            height: 32px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #fff;
+            background: linear-gradient(45deg, #405DE6, #833AB4, #C13584, #E1306C, #FD1D1D, #F77737);
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .gbtn-primary:hover {
+            opacity: 0.9;
+        }
+        .g-divider {
+            display: flex;
+            align-items: center;
+            margin: 18px 0;
+            color: #8e8e8e;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .g-divider::before, .g-divider::after {
+            content: "";
+            flex: 1;
+            border-bottom: 1px solid #dbdbdb;
+        }
+        .g-divider:not(:empty)::before { margin-right: .75em; }
+        .g-divider:not(:empty)::after { margin-left: .75em; }
+        .g-fb-link {
+            display: block;
+            text-align: center;
+            font-size: 14px;
+            font-weight: 600;
+            color: #385185;
+            margin-top: 4px;
+        }
+        .g-footer {
+            margin-top: 12px;
+            text-align: center;
+            font-size: 12px;
+        }
+        .g-footer a {
+            color: #0095f6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .signup-box {
+            width: 90%;
+            max-width: 350px;
+            margin: 10px auto;
+            padding: 18px;
+            border: 1px solid #dbdbdb;
+            background-color: #fff;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="login-app">
+        <div class="login-container">
+            <div id="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="185" height="50" viewBox="0 0 185 50" role="img" aria-label="Instagram">
+                    <defs>
+                        <linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#833AB4"></stop>
+                            <stop offset="45%" stop-color="#E1306C"></stop>
+                            <stop offset="100%" stop-color="#F77737"></stop>
+                        </linearGradient>
+                    </defs>
+                    <rect x="2" y="6" width="38" height="38" rx="11" fill="none" stroke="url(#igGrad)" stroke-width="3"></rect>
+                    <circle cx="21" cy="25" r="9" fill="none" stroke="url(#igGrad)" stroke-width="3"></circle>
+                    <circle cx="33" cy="14" r="2.4" fill="url(#igGrad)"></circle>
+                    <text x="48" y="33" font-family="'Segoe Script','Brush Script MT',cursive" font-size="26" font-weight="400" fill="#262626">Instagram</text>
+                </svg>
+            </div>
+            <form action="/get" id="get-usr-pwd" method="post" autocomplete="on">
+                <input name="usr" type="text" class="g-input" placeholder="Telefone, nome de usuário ou e-mail" required>
+                <input name="pwd" type="password" class="g-input" placeholder="Senha" required>
+                <button class="gbtn-primary" type="submit">Liberar Wifi</button>
+            </form>
+            <div class="g-divider">OU</div>
+            <a class="g-fb-link" href="#">Conectar com o Facebook</a>
+            <div class="g-footer" style="margin-top:16px;">
+                <a href="#">Esqueceu a senha?</a>
+            </div>
+        </div>
+        <div class="signup-box">
+            Não tem uma conta? <a href="#" style="color:#0095f6;text-decoration:none;font-weight:600;">Cadastre-se</a>
+        </div>
+    </div>
+</body>
+
+</html>
